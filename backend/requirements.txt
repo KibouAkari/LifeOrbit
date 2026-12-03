@@ -1,5 +1,5 @@
 fastapi>=0.165.0,<1
-uvicorn>=0.54.0,<1
+uvicorn>=0.55.0,<1
 pymongo>=4.20.1,<5
 pydantic>=2.14.4,<3
 email-validator>=2.4.0,<3
